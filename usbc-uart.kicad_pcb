@@ -1569,7 +1569,7 @@
       (at 3.18 -3.59 90)
       (layer "F.SilkS")
       (hide yes)
-      (uuid "c9e9c4a6-9fdc-4adb-b80f-4df6404a53d1")
+      (uuid "cb046304-1e77-424d-bea9-052ac82d7e04")
       (effects
         (font
           (size 1 1)
@@ -1581,7 +1581,7 @@
       (at 5.655 9.89 0)
       (layer "F.Fab")
       (hide yes)
-      (uuid "33b5e6b9-0ac5-462d-90af-1ee876337622")
+      (uuid "5b1f2e09-5e53-48d1-a041-495ef63be32b")
       (effects
         (font
           (size 1 1)
@@ -1593,7 +1593,7 @@
       (at 0 0 0)
       (layer "F.Fab")
       (hide yes)
-      (uuid "a3e0e72f-fbff-49d5-bfc5-58a4cf3c9a15")
+      (uuid "5ee841f8-a3af-4bb9-956c-267df3f92a8d")
       (effects
         (font
           (size 1.27 1.27)
@@ -1605,7 +1605,7 @@
       (at 0 0 0)
       (layer "F.Fab")
       (hide yes)
-      (uuid "ba24740a-de38-4fe0-b71c-6fe0d17a7ded")
+      (uuid "9d7178da-37c4-4bc2-82da-8499924a697b")
       (effects
         (font
           (size 1.27 1.27)
@@ -9491,7 +9491,7 @@
     )
   )
   (gr_text "CTS"
-    (at 30.875 26.06822 180)
+    (at 30.875 26.76822 180)
     (layer "B.SilkS")
     (uuid "b0e3778c-1651-4673-89c0-53cd2a0d4f58")
     (effects
@@ -9543,7 +9543,7 @@
     )
   )
   (gr_text "RTS"
-    (at 30.875 24.83125 180)
+    (at 30.875 25.53125 180)
     (layer "B.SilkS")
     (uuid "e6256796-5c90-4904-b25f-b50382bf57a7")
     (effects
