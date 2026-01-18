@@ -1,0 +1,10 @@
+(fp_lib_table
+  (version 7)
+  (lib
+    (name "archive")
+    (type "KiCad")
+    (uri "${KIPRJMOD}/footprints.pretty")
+    (options "")
+    (descr "Project archive footprint library")
+  )
+)

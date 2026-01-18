@@ -1,0 +1,211 @@
+(footprint "passives_0402-Cap"
+  (version 20241229)
+  (generator "pcbnew")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (property "Reference" "REF**"
+    (at 0 -1.075 0)
+    (layer "F.SilkS")
+    (uuid "7373ded8-5439-4916-8079-8feabf574405")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (property "Value" "0402-Cap"
+    (at 0 1.075 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "f93ed1bc-9edf-44ed-9799-f65744d2a7fa")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "d79ef8cc-75b4-45b9-85cc-bc3182648587")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (property "Description" ""
+    (at 0 0 0)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "bdb5dc2a-67b7-4fb2-9fd5-4a584d62e219")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (fp_line
+    (start -0.8 -0.4)
+    (end 0.8 -0.4)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "d8726f26-7a8b-4507-aa00-4a8647d3a314")
+  )
+  (fp_line
+    (start -0.8 0.4)
+    (end -0.8 -0.4)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "611be465-a758-4385-b658-69835cd9ec20")
+  )
+  (fp_line
+    (start -0.8 0.4)
+    (end 0.8 0.4)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "58f5ade0-e474-41f8-84ca-a160937e9181")
+  )
+  (fp_line
+    (start 0.8 0.4)
+    (end 0.8 -0.4)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "af3c73b7-fc73-4198-93de-6171a9b3f7eb")
+  )
+  (fp_line
+    (start -0.575 -0.325)
+    (end 0.575 -0.325)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "bc5b8c8d-686f-4641-9ad9-e72a9843a5e5")
+  )
+  (fp_line
+    (start -0.575 0.325)
+    (end -0.575 -0.325)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "c9e606fe-d82f-4c7a-94cd-b07259bcd56e")
+  )
+  (fp_line
+    (start -0.575 0.325)
+    (end 0.575 0.325)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "85adfe7d-cf07-4283-930b-0fdb19a39764")
+  )
+  (fp_line
+    (start 0.575 0.325)
+    (end 0.575 -0.325)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "90a17c2d-009c-492c-9528-d51fd56b5e68")
+  )
+  (fp_line
+    (start -0.15 0)
+    (end 0.15 0)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "User.1")
+    (uuid "b418c713-95c8-4fa8-b1d0-aab4f96fa8cb")
+  )
+  (fp_line
+    (start 0 0.15)
+    (end 0 -0.15)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "User.1")
+    (uuid "957ab5b9-a6e2-4027-be4c-553a23fcc8e8")
+  )
+  (fp_line
+    (start -0.15 0)
+    (end 0.15 0)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "User.2")
+    (uuid "0851a3e0-582d-4d2a-a548-b9280bd720de")
+  )
+  (fp_line
+    (start 0 0.15)
+    (end 0 -0.15)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "User.2")
+    (uuid "cc723437-eb57-4cc9-98cb-047b544f775a")
+  )
+  (fp_text user "${REFERENCE}"
+    (at -0.000005 0 0)
+    (unlocked yes)
+    (layer "User.1")
+    (uuid "dd9400fd-8d03-4bec-8b5e-57125634b3e0")
+    (effects
+      (font
+        (size 0.15 0.15)
+        (thickness 0.15)
+      )
+    )
+  )
+  (pad "1" smd roundrect
+    (at -0.475 0)
+    (size 0.45 0.6)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.125)
+    (uuid "a2a6a04e-0509-4f8c-9b77-5d09a8851882")
+  )
+  (pad "2" smd roundrect
+    (at 0.475 0)
+    (size 0.45 0.6)
+    (layers "F.Cu" "F.Mask" "F.Paste")
+    (roundrect_rratio 0.125)
+    (uuid "89dd7ec5-c920-4a08-9550-49adb554a68c")
+  )
+  (embedded_fonts no)
+  (model "${KIPRJMOD}/3dmodels/cap-0402.STEP"
+    (offset
+      (xyz 0.00012 0.00008 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz -0 -0 0)
+    )
+  )
+)

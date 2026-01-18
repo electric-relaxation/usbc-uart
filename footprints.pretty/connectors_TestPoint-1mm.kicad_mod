@@ -1,0 +1,102 @@
+(footprint "connectors_TestPoint-1mm"
+  (version 20241229)
+  (generator "pcbnew")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "TestPoint, 1mm")
+  (tags "TestPoint, 1mm")
+  (property "Reference" "REF**"
+    (at 0 -1.2 0)
+    (unlocked yes)
+    (layer "F.SilkS")
+    (uuid "761c158d-d825-4366-93b0-82c48360da45")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.1)
+      )
+    )
+  )
+  (property "Value" "TP"
+    (at 0 1 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "84dae11c-8529-4aee-8482-4f6201a191f6")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (property "Datasheet" ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "463eefb5-1478-43f8-bd11-0fa36e9fb710")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (property "Description" "TestPoint, 1mm"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "3c316417-8697-4395-bad4-aec9da398697")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)
+      )
+    )
+  )
+  (attr smd)
+  (fp_circle
+    (center 0 0)
+    (end -0.6 0)
+    (stroke
+      (width 0.05)
+      (type default)
+    )
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "fd2ac11a-17e2-4931-8bfc-15a39f1b8620")
+  )
+  (fp_circle
+    (center 0 0)
+    (end 0.5 0)
+    (stroke
+      (width 0.1)
+      (type default)
+    )
+    (fill no)
+    (layer "F.Fab")
+    (uuid "5fdc0ab5-bab2-4be4-a48a-6a799db96ecb")
+  )
+  (fp_text user "${REFERENCE}"
+    (at 0 0 0)
+    (layer "F.Fab")
+    (uuid "30a25fae-84ce-43cf-8092-27a2bc05c8cb")
+    (effects
+      (font
+        (size 0.25 0.25)
+        (thickness 0.05)
+        (bold yes)
+      )
+    )
+  )
+  (pad "1" smd circle
+    (at 0 0)
+    (size 1 1)
+    (property pad_prop_testpoint)
+    (layers "F.Cu" "F.Mask")
+    (uuid "7c0193bb-a312-49f8-82df-17312897faca")
+  )
+  (embedded_fonts no)
+)
