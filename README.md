@@ -27,11 +27,11 @@
 - Fab files and schematic pdf in the [output directory](https://github.com/electric-relaxation/usbc-uart/tree/main/outputs)
 
 ### Schematic
-[<img src="https://github.com/electric-relaxation/usbc-uart/blob/main/images/usbc-uart-schematic-dark.png?raw=true">]()
+[<img src="https://github.com/electric-relaxation/usbc-uart/blob/main/images/usbc-uart-schematic-dark.png?raw=true">](https://github.com/electric-relaxation/usbc-uart/blob/main/images/usbc-uart-schematic-dark.png?raw=true)
 
 ### Board
-[<img src="https://github.com/electric-relaxation/usbc-uart/blob/main/images/board-top.png?raw=true">]()
+[<img src="https://github.com/electric-relaxation/usbc-uart/blob/main/images/board-top.png?raw=true">](https://github.com/electric-relaxation/usbc-uart/blob/main/images/board-top.png?raw=true)
 
-[<img src="https://github.com/electric-relaxation/usbc-uart/blob/main/images/board-bottom.png?raw=true">]()
+[<img src="https://github.com/electric-relaxation/usbc-uart/blob/main/images/board-bottom.png?raw=true">](https://github.com/electric-relaxation/usbc-uart/blob/main/images/board-bottom.png?raw=true)
 
 
